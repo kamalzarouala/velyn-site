@@ -1,3 +1,6 @@
+## 2026-12-03T02:30Z
+- UPDATED `staying-healthy` (5745 → 5741 words, source reviewed December 1, 2026)
+
 ## 2026-11-22T13:40Z
 - ADDED `mlp-period-pain-en`: Period Pain
 - ADDED `mlp-period-pain-es`: Dolor menstrual
